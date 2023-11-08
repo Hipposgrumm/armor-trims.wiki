@@ -1,7 +1,8 @@
-# Notice: This wiki is currently under construction and updated for a future version. Some things documented here may not exist yet!
 ## Armor Trims Backport Wiki
-### Configuration:
-- [[Config Options|config]]
-- [[Item Tags|tags]]
+### Guide
+- [[Player's Guide|Players-Guide]]
+### Configuration
+- [[Config Options|Config-Options]]
+- [[Item Tags|Item-Tags]]
 ### Add-ons/Compatibility
-- [[How to use API|api-doc]]
+- [[How to use API|How-to-use-API]]
