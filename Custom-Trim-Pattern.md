@@ -13,7 +13,7 @@ public static final ArmorTrimPattern NYAA_TRIM = TrimRegistry.registerTrim(
 The first parameter is the ID that the trim will use. The second is the actual trim pattern associated with that ID.  
 Trim patterns don't necessarily need to be armor trims, though that is the most common usage.
 
-## Template
+## Smithing Template
 It is recommended to create a smithing template for your trim. This template can also be registered like a normal item.
 ```java
 // This is a Fabric implementation. Do Forge stuff for Forge.
