@@ -1,1 +1,0 @@
-#### Note: This wiki is under development and is currently oriented for a future version. Some features are not in the current version of Armor Trims.
